@@ -61,7 +61,7 @@ EOF
 
 ## Post-Clone Checklist
 
-1. Private repo: add it to the `oci-arm-private` runner group (optionally copy `runner-watchdog.yml` with `label: oci-arm` from `template-repo`). Public repo: no runner setup needed.
+1. Private repo: add it to the `oci-arm-private` runner group (optionally add `runner-watchdog.yml` with `label: oci-arm` per `clouatre-labs/.github`). Public repo: no runner or workflow edits needed.
 2. Replace `{{...}}` placeholders in `README.md`, `CITATION.cff`, and `.zenodo.json`, and fill in `AGENTS.md`.
 3. Create the repo ruleset above requiring `CI Result`.
 4. Verify locally: `actionlint && zizmor --min-severity medium .github/workflows && bunx markdownlint-cli2 '**/*.md' && uv run python validate_schema.py --self-test && uv run python validate_schema.py`.
