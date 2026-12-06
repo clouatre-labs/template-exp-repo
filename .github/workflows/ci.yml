@@ -29,7 +29,7 @@ jobs:
     name: Security Result
     permissions:
       contents: read
-    uses: clouatre-labs/.github/.github/workflows/security-lint.yml@83029d8a56379b7ceb65d704bc161380976f52c1
+    uses: clouatre-labs/.github/.github/workflows/security-lint.yml@23bb42f252e4a62d76ebea9d2b57483fa8f89349
     with:
       label: ${{ github.event.repository.visibility == 'public' && 'ubuntu-26.04-arm' || 'oci-arm' }}
       reuse: false
