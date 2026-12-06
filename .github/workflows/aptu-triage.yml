@@ -14,8 +14,9 @@ jobs:
     permissions:
       contents: read
       issues: write
-    uses: clouatre-labs/aptu-github-app/.github/workflows/issue-triage.yml@ab0b72da8967d032652817c9a0ba0d0f33c9249a # v0.2.4
+    uses: clouatre-labs/aptu-github-app/.github/workflows/issue-triage.yml@164409dece82dc8f056d9d3ce176ea79c07a6766
     with:
+      runner_label: ${{ github.event.repository.visibility == 'public' && 'ubuntu-26.04-arm' || 'oci-arm' }}
       originating_repo: ${{ github.event.client_payload.originating_repo }}
       issue_number: ${{ github.event.client_payload.issue_number }}
       ai_provider: ${{ github.event.client_payload.ai_provider || 'openrouter' }}

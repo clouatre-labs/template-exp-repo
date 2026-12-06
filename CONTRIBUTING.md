@@ -1,32 +1,32 @@
 # Contributing
 
-Thanks for contributing to {{REPO_NAME}}. This repository hosts pre-registered experiments; the rules below exist to keep results trustworthy.
+## Prerequisites
 
-## Pre-Registration Requirement
+- Install `git`, [`gh`](https://cli.github.com/), [`uv`](https://docs.astral.sh/uv/), and GPG commit signing, with an SSH key registered on GitHub.
+- Verify authentication: `ssh -T git@github.com && gh auth status`.
 
-Before running any experiment, commit `experiments/<slug>/protocol.md`, `runner-prompt.md`, and `scorer-prompt.md` describing the task, groups, sample size, rubric, and statistical test. The pre-registration commit must precede the first run. Post-hoc protocol edits require a dated addendum, never a silent rewrite.
+## Commits
 
-## Schema Validation
-
-Every experiment must contain a valid `analysis.json` (schema in [DATA_DICTIONARY.md](DATA_DICTIONARY.md)). Run the validator before opening a PR:
+Follow [Conventional Commits](https://www.conventionalcommits.org/) (`feat`, `fix`, `docs`, `refactor`, `ci`, `chore`, `test`), GPG-signed with a [DCO](https://developercertificate.org/) sign-off:
 
 ```bash
-uv run python validate_schema.py
+git commit -S --signoff -m "feat(experiments): pre-register <slug>"
 ```
 
-CI runs the same validator in self-test mode; a PR whose `analysis.json` files fail validation will not merge.
+## Branches & Pull Requests
 
-## Adding an Experiment
+- Branch from `origin/main` with one logical change per PR:
 
-1. Create `experiments/<slug>/` following the layout in [experiments/README.md](experiments/README.md).
-2. Commit the pre-registration artifacts.
-3. Run the experiment; store raw session artifacts under `sessions/`.
-4. Score blind against the rubric; write `scores.json` and `analysis.json`.
-5. Validate, then update the experiment index table in [README.md](README.md).
+```bash
+git fetch -p
+git checkout -b feat/short-description origin/main
+```
 
-## General Guidelines
+- Pre-register each experiment (`protocol.md`, `runner-prompt.md`, `scorer-prompt.md`) before executing runs; validate records with `uv run python validate_schema.py`.
+- Open a PR against `main`, complete the PR template, and address feedback with follow-up commits.
+- Required checks on `main`: `DCO` (org) and `CI Result` (aggregates `lint-commits`, golden `security-lint`, and `schema-check`).
+- PRs squash-merge only; source branches are deleted automatically after merge.
 
-- Conventional Commits are enforced by commitlint in CI.
-- Large binary artifacts do not belong in git; summarize or reference them.
-- Security-relevant files under `.github/` require review from `@clouatre-labs/security-reviewers` (see `CODEOWNERS`).
-- See [AI_POLICY.md](AI_POLICY.md) for the AI-assisted contribution policy.
+## Policies
+
+[AI_POLICY.md](AI_POLICY.md) · [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) · [SECURITY.md](SECURITY.md) · [METHODOLOGY.md](METHODOLOGY.md) · [docs/REPO-STANDARDS.md](docs/REPO-STANDARDS.md)
