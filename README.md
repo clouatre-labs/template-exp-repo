@@ -55,4 +55,4 @@ See [CITATION.cff](CITATION.cff). TODO: fill in authors, version, release date, 
 
 ## Using This Template
 
-Clone or click **Use this template**, then run `bash scripts/bootstrap.sh` to create standard labels and work through the post-clone checklist in [docs/REPO-STANDARDS.md](docs/REPO-STANDARDS.md). Replace all `{{...}}` placeholders in this README, [CITATION.cff](CITATION.cff), `.zenodo.json`, and [CONTRIBUTING.md](CONTRIBUTING.md).
+Click **Use this template**, clone locally, and work through the post-clone checklist in [docs/REPO-STANDARDS.md](docs/REPO-STANDARDS.md): add private repos to the `oci-arm-private` runner group (CI selects `oci-arm` for private repos and `ubuntu-26.04-arm` for public repos automatically), create the `CI Result` ruleset, and replace all `{{...}}` placeholders in this README, [CITATION.cff](CITATION.cff), and `.zenodo.json`. Issue templates, PR template, labels, and merge settings are inherited from `clouatre-labs/.github`.
