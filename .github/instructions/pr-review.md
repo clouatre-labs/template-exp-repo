@@ -39,7 +39,7 @@ Review only what the PR changes. Do not flag issues in files the PR does not tou
 
 ## Adopter Notes
 
-This file is read by the aptu GitHub App during automated PR review. Replace the
+Replace the
 **Source code** section above with rules specific to your project's language and
 toolchain. Add additional sections (Testing, Dependencies, Security) as needed.
 Keep instructions concise: prefer short imperative rules over long paragraphs.
