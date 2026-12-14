@@ -41,4 +41,4 @@
 - `METHODOLOGY.md`: pre-registration and blind-scoring contract.
 - `DATA_DICTIONARY.md`: schema for `analysis.json` and `scores.json`.
 - `CONTRIBUTING.md`: commits, branches, PR flow.
-- `docs/REPO-STANDARDS.md`: runner policy, golden workflows, rulesets.
+- `docs/REPO-STANDARDS.md`: repo-specific artifacts, decisions, post-clone checklist (shared baseline lives in `clouatre-labs/.github`).
