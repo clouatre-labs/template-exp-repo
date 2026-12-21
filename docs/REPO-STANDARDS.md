@@ -26,5 +26,5 @@ post-clone steps.
 
 ## Post-Clone Checklist
 
-1. Replace `{{...}}` placeholders in `README.md`, `CITATION.cff`, and `.zenodo.json`, and fill in `AGENTS.md`.
+1. Replace `{{...}}` placeholders in `README.md`, `CITATION.cff`, and `.zenodo.json` (author, ORCID, affiliation from `~/.config/zenodo/author.json`), and fill in `AGENTS.md`.
 2. Verify locally: `actionlint && zizmor --min-severity medium .github/workflows && bunx markdownlint-cli2 '**/*.md' && uv run python validate_schema.py --self-test && uv run python validate_schema.py`.
