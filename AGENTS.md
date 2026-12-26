@@ -42,3 +42,7 @@
 - `DATA_DICTIONARY.md`: schema for `analysis.json` and `scores.json`.
 - `CONTRIBUTING.md`: commits, branches, PR flow.
 - `docs/REPO-STANDARDS.md`: repo-specific artifacts, decisions, post-clone checklist (shared baseline lives in `clouatre-labs/.github`).
+
+## Issues and pull requests
+
+Before writing an issue or PR body, run `gh repo view --json issueTemplates,pullRequestTemplates` and fill in every heading of the matching template. Templates are inherited from [clouatre-labs/.github](https://github.com/clouatre-labs/.github), so this repo has no copies.
