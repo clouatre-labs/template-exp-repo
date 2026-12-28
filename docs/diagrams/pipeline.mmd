@@ -1,0 +1,9 @@
+graph TD
+    PRE[Commit protocol, rubric and prompts] --> CONTROL[Run control]
+    PRE --> TREATMENT[Run treatment]
+    CONTROL --> SEAL[Seal group labels]
+    TREATMENT --> SEAL
+    SEAL --> SCORE[Score blind against the rubric]
+    SCORE --> ANALYSIS[Unblind and write analysis.json]
+    ANALYSIS --> CHECK[CI checks the analysis.json schema]
+    CHECK --> REPORT[Report results and figures]

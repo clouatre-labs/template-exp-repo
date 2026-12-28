@@ -8,6 +8,8 @@ Thumbs.db
 *.tmp
 
 node_modules/
+__pycache__/
+.venv/
 
 .worktrees/
 .handoff/

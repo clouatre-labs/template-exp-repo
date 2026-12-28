@@ -6,6 +6,7 @@ authors:
   - family-names: "{{AUTHOR_FAMILY_NAMES}}"
     given-names: "{{AUTHOR_GIVEN_NAMES}}"
     orcid: "https://orcid.org/{{ORCID}}"
+    affiliation: "{{AFFILIATION}}"
 repository-code: https://github.com/clouatre-labs/{{REPO_NAME}}
 license: Apache-2.0
 date-released: "{{RELEASE_DATE}}"

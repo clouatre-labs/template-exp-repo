@@ -1,7 +1,0 @@
-version = 1
-
-[[annotations]]
-path = [".github/renovate.json"]
-precedence = "override"
-SPDX-FileCopyrightText = "Copyright © 2026 clouatre-labs"
-SPDX-License-Identifier = "Apache-2.0"
