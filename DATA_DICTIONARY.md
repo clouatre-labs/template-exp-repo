@@ -9,6 +9,7 @@ Each experiment directory `experiments/<slug>/` contains:
 - `analysis.json`: run metadata, message counts, and evaluation scores (schema below)
 - `scores.json`: per-criterion rubric scores with justifications
 - `protocol.md`, `runner-prompt.md`, `scorer-prompt.md`: pre-registration artifacts
+- `label-map.json`: sealed group assignments, committed before scoring
 - `sessions/`: raw session logs or database exports
 
 ## analysis.json

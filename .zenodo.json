@@ -4,18 +4,20 @@
   "upload_type": "dataset",
   "access_right": "open",
   "license": "Apache-2.0",
+  "language": "eng",
   "version": "{{VERSION}}",
   "publication_date": "{{RELEASE_DATE}}",
   "creators": [
     {
       "name": "{{AUTHOR_FAMILY_NAMES}}, {{AUTHOR_GIVEN_NAMES}}",
-      "orcid": "{{ORCID}}"
+      "orcid": "{{ORCID}}",
+      "affiliation": "{{AFFILIATION}}"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "https://github.com/clouatre-labs/{{REPO_NAME}}",
-      "relation": "isIdenticalTo",
+      "relation": "isSupplementTo",
       "resource_type": "software"
     }
   ],
