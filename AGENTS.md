@@ -28,7 +28,7 @@
 
 ## Labels and Milestones
 
-- Prefer Conventional Commits labels (`feat`, `fix`, `docs`, `chore`, `refactor`, `ci`, `test`, `perf`) plus domain (`dependencies`, `security`) and meta labels (`good first issue`, `help wanted`, `duplicate`, `invalid`, `question`, `wontfix`).
+- Label each issue and PR with its Conventional Commits type (`feat`, `fix`, `docs`, `chore`, `refactor`, `test`, `ci`, `perf`) plus any domain label.
 - Theme-based milestones with due dates; close a milestone with its last issue and move carry-over to the current quarter.
 
 ## Do not
